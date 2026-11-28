@@ -99,3 +99,21 @@ Mengembangkan eksperimen di luar paper asli untuk menjawab keterbatasan peneliti
 - [ ] Notebook eksperimen Replikasi & Improvement (`.ipynb`)
 - [ ] Laporan akhir dalam format _mini research paper_
 - [ ] Slide presentasi & persiapan pertanggungjawaban individu
+
+---
+
+## 5. Struktur file
+
+```
+├── README.md
+├── data/
+│   └── Mall_Customers.csv
+├── paper/
+│   └── Sufi_Pratama_2026_JISAMAR_Mall_Customer_Clustering.pdf
+├── notebooks/
+│   └── UAS_DataMining_Replication_Improvement.ipynb   # (menyusul)
+└── reports/
+    ├── Laporan_Akhir_Mini_Paper.pdf                   # (menyusul)
+    └── Slide_Presentasi.pdf                           # (menyusul)
+
+```
